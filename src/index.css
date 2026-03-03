@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 38 45% 95%;
+    --foreground: 24 30% 15%;
+
+    --card: 38 40% 97%;
+    --card-foreground: 24 30% 15%;
+
+    --popover: 38 40% 97%;
+    --popover-foreground: 24 30% 15%;
+
+    --primary: 24 40% 22%;
+    --primary-foreground: 38 45% 95%;
+
+    --secondary: 38 30% 88%;
+    --secondary-foreground: 24 40% 22%;
+
+    --muted: 38 25% 90%;
+    --muted-foreground: 24 15% 45%;
+
+    --accent: 42 75% 55%;
+    --accent-foreground: 24 40% 12%;
+
+    --destructive: 0 45% 45%;
+    --destructive-foreground: 38 45% 95%;
+
+    --border: 30 25% 82%;
+    --input: 30 25% 82%;
+    --ring: 42 75% 55%;
+
+    --radius: 0.5rem;
+
+    --bakery-red: 5 55% 48%;
+    --bakery-red-foreground: 38 45% 95%;
+    --bakery-gold: 42 75% 55%;
+    --bakery-gold-light: 42 60% 75%;
+    --bakery-espresso: 24 40% 22%;
+    --bakery-cream: 38 45% 95%;
+    --bakery-cream-dark: 38 30% 88%;
+
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --shadow-warm: 0 4px 20px -4px hsl(24 40% 22% / 0.12);
+    --shadow-warm-lg: 0 10px 40px -8px hsl(24 40% 22% / 0.18);
+    --shadow-gold: 0 4px 20px -4px hsl(42 75% 55% / 0.3);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-4 py-16 md:px-8 md:py-24 lg:px-16;
+  }
+
+  .container-bakery {
+    @apply mx-auto max-w-7xl;
+  }
+
+  .gold-divider {
+    @apply mx-auto h-px w-24 bg-accent;
+  }
+
+  .card-bakery {
+    @apply rounded-lg bg-card shadow-[var(--shadow-warm)] overflow-hidden transition-transform duration-300 hover:scale-[1.02] hover:shadow-[var(--shadow-warm-lg)];
+  }
+}
